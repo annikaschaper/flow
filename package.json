@@ -1,0 +1,31 @@
+{
+  "name": "not-a-calendar",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@ai-sdk/openai-compatible": "^2.0.45",
+    "@ai-sdk/vue": "^3.0.146",
+    "@exalabs/ai-sdk": "^2.0.1",
+    "@nuxt/fonts": "^0.14.0",
+    "@tailwindcss/vite": "^4.2.2",
+    "ai": "^6.0.146",
+    "better-sqlite3": "^12.8.0",
+    "drizzle-orm": "^0.45.2",
+    "nuxt": "^4.4.2",
+    "tailwindcss": "^4.2.2",
+    "vue": "^3.5.31",
+    "vue-router": "^5.0.4",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "drizzle-kit": "^0.31.10"
+  }
+}
